@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="pictures/icon.png" style="width: 30px;">
+    <title>DURABLE FURNITURE</title>
+    <link rel="stylesheet" href="duraible.css">
+</head>
+
+<body>
+
+    <!-- header section / nav bar -->
+
+    <div class="container-nav" id="home">
+        <header>
+            <div class="logo">
+                <i class="fa-duotone fa-solid fa-couch"
+                    style="--fa-primary-color: #be9657; --fa-secondary-color: #be9657;"></i>
+                <h3>DURABLE <span>FURNITUR</span></h3>
+            </div>
+
+            <div class="nav" id="mynav">
+                <a href="#home" class="active">Home</a>
+                <a href="#Products">Products</a>
+                <a href="#Compare">Compare</a>
+                <a href="#about">About</a>
+            </div>
+
+            <div class="bar" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <div class="cart">
+                <i class="fa-duotone fa-solid fa-cart-shopping" id="cart-bt"
+                    style="--fa-primary-color: #be9657; --fa-secondary-color: #be9657;"></i>
+                <span>0</span>
+            </div>
+        </header>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" class="active"><i class="fas fa-home"></i> Home</a>
+        <a href="#Products"><i class="fas fa-couch"></i> Products</a>
+        <a href="#Compare"><i class="fas fa-balance-scale"></i> Compare</a>
+        <a href="#about"><i class="fas fa-info-circle"></i> About</a>
+        <a href="#footer"><i class="fas fa-headset"></i> Contact</a>
+    </div>
+
+    <div class="cart-tab">
+        <h1>Shopping Cart</h1>
+        <div class="list-cart">
+            show item here
+        </div>
+        <div class="btnn">
+            <button class="close">Close</button>
+            <button class="checkout">Check Out</button>
+        </div>
+    </div>
+
+    <!-- hero section  -->
+
+    <div class="hero">
+        <h1 data-aos="fade-up" data-aos-delay="150" data-aos-duration="700" data-aos-easing="ease-in-out">Premium Furniture for Modern Living</h1>
+        <p data-aos="fade-up" data-aos-delay="300" data-aos-duration="900" data-aos-easing="ease-in-out">Discover our exquisite collection of handcrafted furniture that combines elegance, comfort, and durability
+        </p>
+        <a href="#products" class="btn" data-aos="fade-up" data-aos-delay="450" data-aos-duration="1100" data-aos-easing="ease-in-out">Explore Collection</a>
+    </div>
+
+    <!-- slider  -->
+
+    <div class="slider" style="--width:100px; --height:50px; --quanitiy:4;">
+        <div class="list">
+            <h3 class="item item-show" style="--position: 1.2;">- MONEY BACK GARENTY</h3>
+            <h3 class="item item-show" style="--position: 2.2;">- 24/7 SUPPORT</h3>
+            <h3 class="item item-show" style="--position: 3;">- HIGH QUALITY MATERIAL</h3>
+            <h3 class="item item-show" style="--position: 4;">- FREE DELIVERY TO YOUR HOME</h3>
+            <h3 class="item item-m" style="--position: 1;">- MONEY BACK GARENTY</h3>
+            <h3 class="item item-m" style="--position: 2.4;">- 24/7 SUPPORT</h3>
+            <h3 class="item item-m" style="--position: 3.5;">- HIGH QUALITY MATERIAL</h3>
+            <h3 class="item-hide" style="--position: 1;">-ORDER NOW</h3>
+            <h3 class="item-hide" style="--position: 3;">- 24/7 SUPPORT</h3>
+        </div>
+    </div>
+
+    <!-- product section -->
+
+    <section class="products-section" id="Products">
+        <h1 data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000" data-aos-easing="ease-in-out">Modern
+            Furniture Collection</h1>
+        <p class="p" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">Discover our handcrafted pieces
+            designed to elevate your living space with elegance and comfort</p>
+
+        <div class="filters" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200"
+            data-aos-easing="ease-in-out">
+            <button class="filter-btn active" data-category="sofa">Sofas</button>
+            <button class="filter-btn" data-category="chair">Chairs</button>
+            <button class="filter-btn" data-category="table">Tables</button>
+            <button class="filter-btn" data-category="bed">Beds</button>
+        </div>
+
+        <div class="products-con">
+            <!-- Sofas -->
+            <!-- sofa 1 -->
+            <div class="pro-card" data-category="sofa" data-aos="zoom-in" data-aos-delay="150" data-aos-duration="700"
+                data-aos-easing="ease-in-out">
+                <div class="card-image">
+                    <div class="sale">Save 6%</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/sofa13.jpg" alt="Duraible sofa" class="default-img">
+                    <img src="pictures/sofa14.jpg" alt="Duraible sofa" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/durable-d.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                        <!-- <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button> -->
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">Duraible furniture</div>
+                    <h3 class="p-title">Oasis L-Shape Sectional Sofa</h3>
+                    <p class="product-des">Modern fabric sofa with solid wood frame, 36% off at Wooden Street. Includes
+                        free shipping.</p>
+                    <div class="p-price">
+                        <div class="price">$45,989<del>$48,989</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="points">4.9</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- sofa 2 -->
+            <div class="pro-card" data-category="sofa" data-aos="zoom-in" data-aos-delay="250" data-aos-duration="900"
+                data-aos-easing="ease-in-out">
+                <div class="card-image">
+                    <div class="sale">Flat 50%</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/sofa9.jpg" alt="Duraible sofa" class="default-img">
+                    <img src="pictures/sofa10.jpg" alt="Duraible sofa" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/hermain.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">Herman Miller Furniture</div>
+                    <h3 class="p-title">Jude Range Velvet Sofa</h3>
+                    <p class="product-des">Contemporary velvet sofa in Navy/Green/Burnt Orange. Part of Sofa.com's
+                        summer sale.</p>
+                    <div class="p-price">
+                        <div class="price">$599 <del>$1199</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.5</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- sofa 3 -->
+            <div class="pro-card" data-category="sofa" data-aos="zoom-in" data-aos-delay="350" data-aos-duration="1100"
+                data-aos-easing="ease-in-out">
+                <div class="card-image">
+                    <div class="sale">Sale 10% Off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/sofa15.jpg" alt="Duraible sofa" class="default-img">
+                    <img src="pictures/sofa16.jpg" alt="Duraible sofa" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/fendi.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">FENDI Casa Furniture</div>
+                    <h3 class="p-title">Camaleonda Modular Sofa</h3>
+                    <p class="product-des">Reissued 1970s icon by Mario Bellini. Reconfigurable modules with deep
+                        tufting and organic shapes</p>
+                    <div class="p-price">
+                        <div class="price">$3,780<del>$4,200</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="points">4.8</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- sofa 4 -->
+            <div class="pro-card" data-category="sofa" data-aos="zoom-in" data-aos-delay="150" data-aos-duration="700"
+                data-aos-easing="ease-in-out">
+                <div class="card-image">
+                    <div class="sale">Save 23%</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/sofa5.jpg" alt="Duraible sofa" class="default-img">
+                    <img src="pictures/sofa6.jpg" alt="Duraible sofa" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/durable-d.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">Duraible furniture</div>
+                    <h3 class="p-title">Gwen Cream Curved Sofa</h3>
+                    <p class="product-des">Sculptural curved design with foam core cushions and throw pillows. Trendy
+                        for 2025.</p>
+                    <div class="p-price">
+                        <div class="price">$1199 <del>$1559</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.4</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- sofa 5 -->
+            <div class="pro-card" data-category="sofa" data-aos="zoom-in" data-aos-delay="250" data-aos-duration="900"
+                data-aos-easing="ease-in-out">
+                <div class="card-image">
+                    <div class="sale">Save 20%</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/sofa3.jpg" alt="Duraible sofa" class="default-img">
+                    <img src="pictures/sofa4.jpg" alt="Duraible sofa" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/durable-d.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">Duraible furniture</div>
+                    <h3 class="p-title">Bigsyy 3-Seat Cloud Sectional</h3>
+                    <p class="product-des">Deep-seat sleeper sofa with throw pillows. Modern slate grey design.</p>
+                    <div class="p-price">
+                        <div class="price">$589.99<del>$739</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.6</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- sofa 6 -->
+            <div class="pro-card" data-category="sofa" data-aos="zoom-in" data-aos-delay="350" data-aos-duration="1100"
+                data-aos-easing="ease-in-out">
+                <div class="card-image">
+                    <div class="sale">Sale 20% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/sofa-1.jpg" alt="Duraible sofa" class="default-img">
+                    <img src="pictures/sofa-2.jpg" alt="Duraible sofa" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/hermain.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">Herman Miller Furniture</div>
+                    <h3 class="p-title">Boomerang Angled Corner Sofa</h3>
+                    <p class="product-des">Asymmetrical design for floating room layouts. Upholstered in mohair blend
+                    </p>
+                    <div class="p-price">
+                        <div class="price">$2,280<del>$2,850</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="points">4.9</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Chairs -->
+            <!-- chair 1 -->
+            <div class="pro-card hidden" data-category="chair">
+                <div class="card-image">
+                    <div class="sale">Flat 30% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/chair3.jpg" alt="Duraible chair" class="default-img">
+                    <img src="pictures/chair4.jpg" alt="Duraible chair" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/hermain.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">Herman Miller Furniture</div>
+                    <h3 class="p-title">Cloud Comfort Seater</h3>
+                    <p class="product-des">Memory foam cushions with removable linen covers.</p>
+                    <div class="p-price">
+                        <div class="price">$1,050<del>$1,500</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.8</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- chair 2 -->
+            <div class="pro-card hidden" data-category="chair">
+                <div class="card-image">
+                    <div class="sale">Sale 40% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/chair5.jpg" alt="Duraible chair" class="default-img">
+                    <img src="pictures/chair6.jpg" alt="Duraible chair" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/fendi.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">FENDI Casa Furniture</div>
+                    <h3 class="p-title">Vintage Chesterfield Chair</h3>
+                    <p class="product-des">Genuine leather with tufted back and antique brass legs.</p>
+                    <div class="p-price">
+                        <div class="price">$1,440<del>$2,400</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="points">4.9</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- chair 3 -->
+            <div class="pro-card hidden" data-category="chair">
+                <div class="card-image">
+                    <div class="sale">Save 25%</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/chair11.jpg" alt="Duraible chair" class="default-img">
+                    <img src="pictures/chair12.jpg" alt="Duraible chair" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/durable-d.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">duraible Furniture</div>
+                    <h3 class="p-title">Corsair TC100 Relaxed</h3>
+                    <p class="product-des">Fabric upholstery, wide seat base, waterfall edge for leg comfort, and 160°
+                        recline. Minimalist aesthetic.</p>
+                    <div class="p-price">
+                        <div class="price">$187<del>$249</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.4</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- chair 4 -->
+            <div class="pro-card hidden" data-category="chair">
+                <div class="card-image">
+                    <div class="sale">Sale 20% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/chair9.jpg" alt="Duraible chair" class="default-img">
+                    <img src="pictures/chair10.jpg" alt="Duraible chair" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/hermain.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">Herman Miller Furniture</div>
+                    <h3 class="p-title">Herman Miller Embody</h3>
+                    <p class="product-des">Scientifically designed for spine alignment, dynamic pixelated support, and
+                        breathable recycled fabric. 12-year warranty.</p>
+                    <div class="p-price">
+                        <div class="price">$1,516<del>$1,895</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.6</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- chair 5 -->
+            <div class="pro-card hidden" data-category="chair">
+                <div class="card-image">
+                    <div class="sale">Sale 11% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/chair2.jpg" alt="Duraible chair" class="default-img">
+                    <img src="pictures/chair1.jpg" alt="Duraible chair" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/durable-d.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">durable Furniture</div>
+                    <h3 class="p-title"> Secretlab Titan Evo</h3>
+                    <p class="product-des">Premium racing-style chair with magnetic head/back cushions, 4D armrests, and
+                        165° recline. Features cooling leatherette upholstery and adjustable lumbar support.</p>
+                    <div class="p-price">
+                        <div class="price">$399<del>$499</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="points">4.8</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- chair 6 -->
+            <div class="pro-card hidden" data-category="chair">
+                <div class="card-image">
+                    <div class="sale">Sale 20% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/chair7.jpg" alt="Duraible chair" class="default-img">
+                    <img src="pictures/chair8.jpg" alt="Duraible chair" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/fendi.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">FENDI Casa Furniture</div>
+                    <h3 class="p-title">Six Penny Upholstered Dining Chair</h3>
+                    <p class="product-des">Washable linen slipcovers, deep seat cushion, and oak legs. Designed for long
+                        meals and easy maintenance.</p>
+                    <div class="p-price">
+                        <div class="price">$236<del>$295</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="points">4.9</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- tables -->
+            <!-- table 1 -->
+            <div class="pro-card hidden" data-category="table">
+                <div class="card-image">
+                    <div class="sale">Sale 30% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/table8.jpg" alt="Duraible table" class="default-img">
+                    <img src="pictures/table7.jpg" alt="Duraible table" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/fendi.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">FENDI Casa Furniture</div>
+                    <h3 class="p-title">Minimalist Marble Coffee Table</h3>
+                    <p class="product-des">Round Carrara marble top with gold-tone base; waterproof sealant.</p>
+                    <div class="p-price">
+                        <div class="price">$301<del>$430</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.8</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- table 2 -->
+            <div class="pro-card hidden" data-category="table">
+                <div class="card-image">
+                    <div class="sale">Save 30%</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/table1.jpg" alt="Duraible table" class="default-img">
+                    <img src="pictures/table2.jpg" alt="Duraible table" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/hermain.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">Herman Miller Furniture</div>
+                    <h3 class="p-title">Urban Craft Extendable Dining Table</h3>
+                    <p class="product-des">Solid oak table with butterfly leaf extension (seats 6–10); rustic finish.
+                    </p>
+                    <div class="p-price">
+                        <div class="price">$665<del>$950</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.6</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- table 3 -->
+            <div class="pro-card hidden" data-category="table">
+                <div class="card-image">
+                    <div class="sale">Flat 30% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/table3.jpg" alt="Duraible table" class="default-img">
+                    <img src="pictures/table4.jpg" alt="Duraible table" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/durable-d.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">durable Furniture</div>
+                    <h3 class="p-title">Rustic Farmhouse Trestle Table</h3>
+                    <p class="product-des">Reclaimed pine with distressed finish; includes two benches.</p>
+                    <div class="p-price">
+                        <div class="price">$616<del>$880</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="points">4.9</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- table 4 -->
+            <div class="pro-card hidden" data-category="table">
+                <div class="card-image">
+                    <div class="sale">Sale 30% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/table5.jpg" alt="Duraible table" class="default-img">
+                    <img src="pictures/table6.jpg" alt="Duraible table" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/hermain.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">Herman Miller Furniture</div>
+                    <h3 class="p-title">Mid-Century Walnut Side Table</h3>
+                    <p class="product-des">Compact design with hairpin legs and hidden storage compartment.</p>
+                    <div class="p-price">
+                        <div class="price">$113<del>$190</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.5</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- table 5 -->
+            <div class="pro-card hidden" data-category="table">
+                <div class="card-image">
+                    <div class="sale">Flat 30% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/table9.jpg" alt="Duraible table" class="default-img">
+                    <img src="pictures/table10.jpg" alt="Duraible table" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/durable-d.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">durable Furniture</div>
+                    <h3 class="p-title">Ladder-Style Bookshelf Table</h3>
+                    <p class="product-des">Dual-purpose design: workspace + 4-tier shelving; bamboo construction.</p>
+                    <div class="p-price">
+                        <div class="price">$217<del>$310</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.3</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- table 6 -->
+            <div class="pro-card hidden" data-category="table">
+                <div class="card-image">
+                    <div class="sale">Sale 30% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/table11.jpg" alt="Duraible table" class="default-img">
+                    <img src="pictures/table12.jpg" alt="Duraible table" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/fendi.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">FENDI Casa Furniture</div>
+                    <h3 class="p-title">Foldable Wall-Mounted Console Table</h3>
+                    <p class="product-des">Space-saving design with matte black metal frame; holds up to 50 lbs.</p>
+                    <div class="p-price">
+                        <div class="price">$154<del>$220</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="points">4.8</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Beds -->
+            <!-- bed 1 -->
+            <div class="pro-card hidden" data-category="bed">
+                <div class="card-image">
+                    <div class="sale">Save 10%</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/bed1.jpg" alt="Duraible bed" class="default-img">
+                    <img src="pictures/bed2.jpg" alt="Duraible bed" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/durable-d.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">durable Furniture</div>
+                    <h3 class="p-title">Merrick Lane Wingback</h3>
+                    <p class="product-des">Tufted headboard, queen size</p>
+                    <div class="p-price">
+                        <div class="price">$298.79<del>$331.99</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="points">4.8</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- bed 2 -->
+            <div class="pro-card hidden" data-category="bed">
+                <div class="card-image">
+                    <div class="sale">Save 61%</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/bed9.jpg" alt="Duraible bed" class="default-img">
+                    <img src="pictures/bed10.jpg" alt="Duraible bed" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/fendi.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">FENDI Casa Furniture</div>
+                    <h3 class="p-title">Dreamcloud Hybrid Mattress</h3>
+                    <p class="product-des">Hybrid design with quilted top for luxury feel; praised as "best mattress
+                        under $1,000" for support.</p>
+                    <div class="p-price">
+                        <div class="price">$399<del>$1,014</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="points">4.9</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- bed 3 -->
+            <div class="pro-card hidden" data-category="bed">
+                <div class="card-image">
+                    <div class="sale">Flat 14% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/bed11.jpg" alt="Duraible bed" class="default-img">
+                    <img src="pictures/bed12.jpg" alt="Duraible bed" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/hermain.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">Herman Miller Furniture</div>
+                    <h3 class="p-title">Kallabe Full Storage Bed</h3>
+                    <p class="product-des">4 drawers, LED headboard, USB ports </p>
+                    <div class="p-price">
+                        <div class="price">$239.99<del>$279.99</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.5</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- bed 4 -->
+            <div class="pro-card hidden" data-category="bed">
+                <div class="card-image">
+                    <div class="sale">Sale 10% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/bed3.jpg" alt="Duraible bed" class="default-img">
+                    <img src="pictures/bed4.jpg" alt="Duraible bed" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/fendi.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">FENDI Casa Furniture</div>
+                    <h3 class="p-title">Merrick Lane Upholstered Wingback Platform Bed</h3>
+                    <p class="product-des">Modern platform bed with tufted beige headboard; no assembly fees</p>
+                    <div class="p-price">
+                        <div class="price">$298.79<del>$331.99</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.3</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- bed 5 -->
+            <div class="pro-card hidden" data-category="bed">
+                <div class="card-image">
+                    <div class="sale">Sale 25% off</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/bed6.jpg" alt="Duraible bed" class="default-img">
+                    <img src="pictures/bed5.jpg" alt="Duraible bed" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/durable-d.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">durable Furniture</div>
+                    <h3 class="p-title">Minimalist Platform Bed</h3>
+                    <p class="product-des">Low-profile Scandinavian design with oak legs.</p>
+                    <div class="p-price">
+                        <div class="price">$637.50<del>$850</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.7</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- bed 6 -->
+            <div class="pro-card hidden" data-category="bed">
+                <div class="card-image">
+                    <div class="sale">Save 20%</div>
+                    <div class="quick-btn">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <img src="pictures/bed7.jpg" alt="Duraible bed" class="default-img">
+                    <img src="pictures/bed8.jpg" alt="Duraible bed" class="hover-img">
+                    <div class="action-cart">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <a class="docx-download" href="docx/fendi.docx" download>
+                            <button class="add-to-cartt">
+                            <i class="fas fa-shopping-cart"></i> Download details
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div class="pro-info">
+                    <div class="brand">FENDI Casa Furniture</div>
+                    <h3 class="p-title">Serene Sleep Queen Bed</h3>
+                    <p class="product-des">Solid wood frame with upholstered headboard and built-in storage.</p>
+                    <div class="p-price">
+                        <div class="price">$960<del>$1,200</del></div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="points">4.5</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="brandss">
+        <h2 data-aos="fade-up" data-aos-delay="150" data-aos-duration="700" data-aos-easing="ease-in-out">Featured
+            Brands</h2>
+        <div class="brands-logos">
+            <img data-aos="zoom-in" data-aos-delay="150" data-aos-duration="800" data-aos-easing="ease-in-out"
+                src="pictures/b177d647-908d-425b-914d-fc7998c4a5c1.jpg-removebg-preview (1).png" alt="brand1"
+                class="brand-logoo">
+            <img data-aos="zoom-in" data-aos-delay="250" data-aos-duration="900" data-aos-easing="ease-in-out"
+                src="pictures/b177d647-908d-425b-914d-fc7998c4a5c1.jpg__1_-removebg-preview (1).png" alt="brand2"
+                class="brand-logoo">
+            <img data-aos="zoom-in" data-aos-delay="400" data-aos-duration="1100" data-aos-easing="ease-in-out"
+                src="pictures/b177d647-908d-425b-914d-fc7998c4a5c1.jpg__2_-removebg-preview (1).png" alt="brand3"
+                class="brand-logoo">
+        </div>
+    </section>
+
+    <!-- product comparision -->
+
+    <div class="comparison-container" id="Compare">
+        <div class="page-header">
+            <h1>Product Comparison</h1>
+            <p>Compare top brands of durable furniture to find the perfect match for your home</p>
+        </div>
+
+        <div class="compare-controls">
+            <select id="brandA" class="brand-select">
+                <option value="none">Select Brand A</option>
+                <option value="brand1">Herman Miller</option>
+                <option value="brand2">Fendi Casa</option>
+                <option value="brand3">Durable Furniture</option>
+            </select>
+
+            <select id="brandB" class="brand-select">
+                <option value="none">Select Brand B</option>
+                <option value="brand1">Herman Miller</option>
+                <option value="brand2">Fendi Casa</option>
+                <option value="brand3">Durable Furniture</option>
+            </select>
+
+            <button id="compareBtn" class="compare-btn">Compare Now</button>
+        </div>
+
+        <div class="no-comparison" id="noComparison">
+            <i class="fas fa-balance-scale"></i>
+            <h3>Select Two Brands to Compare</h3>
+            <p>Choose two furniture brands from the dropdown menus above to see a detailed comparison of their features,
+                materials, and pricing.</p>
+        </div>
+
+        <table class="comparison-table" id="table-brand1-brand2">
+            <tr>
+                <th>Feature Name</th>
+                <th>
+                    <div class="brand-title">Herman Miller</div>
+                </th>
+                <th>
+                    <div class="brand-title">Fendi Casa</div>
+                </th>
+            </tr>
+            <tr>
+                <td class="feature-name">Material Quality</td>
+                <td>Solid Wood</td>
+                <td>Engineered Wood</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Durability</td>
+                <td class="highlight">10 Years</td>
+                <td>7 Years</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Warranty</td>
+                <td class="highlight">5 Years</td>
+                <td>3 Years</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Price</td>
+                <td>₹20,000</td>
+                <td class="highlight">₹15,000</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Style</td>
+                <td>Modern</td>
+                <td>Classic</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Eco-Friendly</td>
+                <td class="highlight">Yes</td>
+                <td>No</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Delivery Time</td>
+                <td>3-5 days</td>
+                <td class="highlight">2-3 days</td>
+            </tr>
+        </table>
+
+        <table class="comparison-table" id="table-brand1-brand3">
+            <tr>
+                <th>Feature Name</th>
+                <th>
+                    <div class="brand-title">Herman Miller</div>
+                </th>
+                <th>
+                    <div class="brand-title">Durable Furniture</div>
+                </th>
+            </tr>
+            <tr>
+                <td class="feature-name">Material Quality</td>
+                <td>Solid Wood</td>
+                <td class="highlight">Teak Wood</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Durability</td>
+                <td>10 Years</td>
+                <td class="highlight">12 Years</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Warranty</td>
+                <td>5 Years</td>
+                <td class="highlight">7 Years</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Price</td>
+                <td class="highlight">₹20,000</td>
+                <td>₹25,000</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Style</td>
+                <td>Modern</td>
+                <td>Rustic</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Eco-Friendly</td>
+                <td class="highlight">Yes</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Delivery Time</td>
+                <td>3-5 days</td>
+                <td class="highlight">1-2 days</td>
+            </tr>
+        </table>
+
+        <table class="comparison-table" id="table-brand2-brand3">
+            <tr>
+                <th>Feature Name</th>
+                <th>
+                    <div class="brand-title">Fendi Casa</div>
+                </th>
+                <th>
+                    <div class="brand-title">Durable Furniture</div>
+                </th>
+            </tr>
+            <tr>
+                <td class="feature-name">Material Quality</td>
+                <td>Engineered Wood</td>
+                <td class="highlight">Teak Wood</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Durability</td>
+                <td>7 Years</td>
+                <td class="highlight">12 Years</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Warranty</td>
+                <td>3 Years</td>
+                <td class="highlight">7 Years</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Price</td>
+                <td class="highlight">₹15,000</td>
+                <td>₹25,000</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Style</td>
+                <td>Classic</td>
+                <td>Rustic</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Eco-Friendly</td>
+                <td>No</td>
+                <td class="highlight">Yes</td>
+            </tr>
+            <tr>
+                <td class="feature-name">Delivery Time</td>
+                <td>2-3 days</td>
+                <td class="highlight">1-2 days</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- About us -->
+    <div class="about-con">
+        <div class="container-About" id="about">
+
+            <div class="left" data-aos="fade-up" data-aos-delay="150" data-aos-duration="700"
+                data-aos-easing="ease-in-out">
+
+                <h2>Contact Us</h2>
+                <p>Visit our shop or contact us for personalized assistance.</p>
+
+                <div class="info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <strong>Our Showroom:</strong>
+                    Address, City, Country
+                </div>
+
+                <div class="info">
+                    <i class="fas fa-phone"></i>
+                    <strong>Phone:</strong> +92 300 0000000
+                </div>
+
+                <div class="info">
+                    <i class="fas fa-envelope"></i>
+                    <strong>Email:</strong> info@durable.com
+                </div>
+
+                <div class="info">
+                    <i class="fas fa-clock"></i>
+                    <strong>Opening Hours:</strong>
+                    <p>Monday - Saturday: 9AM - 8PM</p>
+                    <p>Sunday: 11AM - 4PM</p>
+                </div>
+            </div>
+
+            <div class="right" data-aos="fade-up" data-aos-delay="350" data-aos-duration="1000"
+                data-aos-easing="ease-in-out">
+                <h2>Our Location</h2>
+                <iframe src="https://www.google.com/maps?q=karachi&output=embed" title="Map">
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+
+            <!-- Column 1 -->
+            <div class="footer-column" data-aos="fade-up" data-aos-delay="150" data-aos-duration="700"
+                data-aos-easing="ease-in-out">
+                <div class="footer-brand">
+                    <i class="fa-duotone fa-solid fa-couch"
+                        style="--fa-primary-color: #be9657; --fa-secondary-color: #be9657;"></i>
+                    <h2>DURABLE <span>FURNITURE</span></h2>
+                </div>
+                <p style="margin-top: 0;">Premium furniture for modern living spaces</p>
+                <p><strong>ASK Question</strong></p>
+                <input type="email" placeholder="Enter your email" class="footer-input">
+                <br>
+                <button class="footer-button">ASK</button>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="footer-column" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000"
+                data-aos-easing="ease-in-out">
+                <h3>Links</h3>
+                <ul class="footer-links">
+                    <li><img src="https://cdn-icons-png.flaticon.com/512/1946/1946436.png"><a href="#">Home</a></li>
+                    <li><img src="https://cdn-icons-png.flaticon.com/512/609/609803.png"><a href="#">Product</a></li>
+                    <li><img src="https://cdn-icons-png.flaticon.com/512/1828/1828911.png"><a href="#">Compare</a></li>
+                    <li><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png"><a href="#">Contact</a></li>
+                    <li><img src="https://cdn-icons-png.flaticon.com/512/942/942748.png"><a href="#">About</a></li>
+                    <li><img src="https://cdn-icons-png.flaticon.com/512/1828/1828970.png"><a href="#">Terms and
+                            Conditions</a></li>
+                    <li><img src="https://cdn-icons-png.flaticon.com/512/1828/1828961.png"><a href="#">Privacy
+                            Policy</a></li>
+                    <li><img src="https://cdn-icons-png.flaticon.com/512/1828/1828963.png"><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="footer-column" data-aos="fade-up" data-aos-delay="450" data-aos-duration="1200"
+                data-aos-easing="ease-in-out">
+                <p style="font-size: 20px;">If you have any questions regarding orders, products etc please contact us.
+                </p>
+                <p><strong>Monday to Friday:</strong> 10:00 AM - 8:00 PM</p>
+                <p><strong>Phone:</strong> +92 XXXX</p>
+                <p><strong>Email:</strong> info@durable.com</p>
+                <p><strong>Address:</strong> 123 House Street</p>
+            </div>
+
+        </div>
+
+        <!-- Social Icons -->
+        <div class="footer-social" data-aos="fade-up" data-aos-delay="150" data-aos-duration="700"
+            data-aos-easing="ease-in-out">
+            <a href="https://www.facebook.com" target="_blank"><img
+                    src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+            <a href="https://www.instagram.com" target="_blank"><img
+                    src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"></a>
+            <a href="https://www.twitter.com" target="_blank"><img
+                    src="https://cdn-icons-png.flaticon.com/512/5968/5968830.png" alt="Twitter"></a>
+            <a href="https://www.youtube.com" target="_blank"><img
+                    src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube"></a>
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 Durable Furniture. designed by Haris.
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+
+</body>
+
+<script src="duraible.js"></script>
+
+</html>
